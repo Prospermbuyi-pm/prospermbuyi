@@ -61,7 +61,7 @@ const translations = {
     educationLabel: 'Mon parcours',
     educationTitle: 'Formation académique.',
     degree: 'Master en Gestion Informatique',
-    school: 'ITM Lubumbashi',
+    school: 'ISTAM Lubumbashi',
     educationNote:
       'Une formation supérieure en gestion informatique, au croisement de la technologie et des besoins des organisations.',
     contactLabel: 'Une idée en tête ?',
@@ -134,7 +134,7 @@ const translations = {
     educationLabel: 'My background',
     educationTitle: 'Academic education.',
     degree: 'Master’s in IT Management',
-    school: 'ITM Lubumbashi',
+    school: 'ISTAM Lubumbashi',
     educationNote:
       'Graduate-level training in IT management, connecting technology with the needs of organizations.',
     contactLabel: 'Have an idea?',
