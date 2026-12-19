@@ -175,15 +175,23 @@ function App() {
   useEffect(() => {
     document.documentElement.dataset.theme = theme
     document.documentElement.lang = language
-    document.title = language === 'fr'
+    const pageTitle = language === 'fr'
       ? 'Prospère Mbuyi — Développeur web & mobile'
       : 'Prospère Mbuyi — Web & Mobile Developer'
-    document.querySelector('meta[name="description"]')?.setAttribute(
+    const pageDescription = language === 'fr'
+      ? 'Portfolio de Prospère Mbuyi, développeur web et mobile à Lubumbashi. React.js, React Native, Flutter, Python et gestion de données.'
+      : 'Portfolio of Prospère Mbuyi, web and mobile developer in Lubumbashi. React.js, React Native, Flutter, Python and data management.'
+
+    document.title = pageTitle
+    document.querySelector('meta[name="description"]')?.setAttribute('content', pageDescription)
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', pageTitle)
+    document.querySelector('meta[property="og:description"]')?.setAttribute('content', pageDescription)
+    document.querySelector('meta[property="og:locale"]')?.setAttribute(
       'content',
-      language === 'fr'
-        ? 'Portfolio de Prospère Mbuyi, développeur web et mobile à Lubumbashi. React.js, React Native, Flutter, Python et gestion de données.'
-        : 'Portfolio of Prospère Mbuyi, web and mobile developer in Lubumbashi. React.js, React Native, Flutter, Python and data management.',
+      language === 'fr' ? 'fr_FR' : 'en_US',
     )
+    document.querySelector('meta[name="twitter:title"]')?.setAttribute('content', pageTitle)
+    document.querySelector('meta[name="twitter:description"]')?.setAttribute('content', pageDescription)
   }, [theme, language])
 
   const whatsappUrl = `https://wa.me/243973334127?text=${encodeURIComponent(
